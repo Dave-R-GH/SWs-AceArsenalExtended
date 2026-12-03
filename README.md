@@ -7,10 +7,11 @@ Need help ? [Contact me on Discord](https://discord.gg/CyHt2T3rYv) on channel #a
 
 ## For users
 
-Install mod from Steam Workshop 
-- [For USP AIO](https://steamcommunity.com/sharedfiles/filedetails/?id=2522642015)
-- [For AMF AIO](https://steamcommunity.com/sharedfiles/filedetails/?id=2522640148)
-- [For Australian Commandos Weapon Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2689711987)
+Load this core with CBA_A3 and ACE3. Gear options are defined by the gear addon's own configuration or by a separate compatibility addon. This repository includes optional packs for ACE/vanilla gear, CUP, and RHS.
+
+To build locally, run HEMTT from the repository root with the command below.
+
+    hemtt build
 
 ### ACE Arsenal
 
@@ -23,7 +24,7 @@ Install mod from Steam Workshop
 ACE3 Arsenal Extended is also now available in 3DEN Editor. 
 
 An additional property "Texture options (ACE Arsenal Extended)" is available. This property is used by Arsenal to store "texture options" that would be otherwise lost. 
-This property is an array of key-value pairs `[["model_option","value"], ...]`, example : `[["USP_G3C_pantscamo","M81"]]`.
+This property is an array of key-value pairs `[["model_option","value"], ...]`, example : `[["example_uniform_pantscamo","M81"]]`.
 
 ## For mod creators
 

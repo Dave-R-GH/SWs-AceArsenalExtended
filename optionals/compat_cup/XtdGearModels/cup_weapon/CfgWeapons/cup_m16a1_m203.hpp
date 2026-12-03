@@ -2,7 +2,7 @@ class cup_m16a1_m203
 {
     options[] = { "paintjob" };
     label="M16A1 M203";
-    class paintjob : camo
+    class paintjob
     {
         label = "Heatshield Paintjob";
         values[] = { "clean", "FS", "USA" };
