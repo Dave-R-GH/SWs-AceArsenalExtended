@@ -9,7 +9,7 @@ Need help ? [Contact me on Discord](https://discord.gg/CyHt2T3rYv) on channel #a
 
 Load this core with CBA_A3 and ACE3. Gear options are defined by the gear addon's own configuration or by a separate compatibility addon. This repository includes optional packs for ACE/vanilla gear, CUP, and RHS.
 
-WBK Kit Menu compatibility is bundled and activates when WBK Kit Menu is loaded. Use the fork in place of the original ACEAX core and its standalone WBK patch.
+The Eden texture-persistence patch is bundled. WBK Kit Menu compatibility is bundled and activates when WBK Kit Menu is loaded. Use the fork in place of the original ACEAX core and its standalone Eden and WBK patches.
 
 To build locally, run HEMTT from the repository root with the command below.
 
